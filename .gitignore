@@ -1,0 +1,15 @@
+# LaTeX build artifacts
+.build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Generated PDFs (keep the folder, ignore the files)
+output/*
+!output/.gitkeep
+
+# Your personal photo — don't commit it to a public repo
+img/image.png
